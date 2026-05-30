@@ -1,1 +1,2 @@
 # agrinho-2026
+O jogador controla uma turbina eólica utilizando as teclas de seta para coletar rajadas de vento que aparecem na tela. Cada rajada coletada gera energia, aumentando a pontuação. O objetivo é acumular energia suficiente para abastecer uma cidade, demonstrando de forma interativa como a energia dos ventos pode ser transformada em eletricidade limpa e renovável. O projeto busca conscientizar sobre a importância das fontes de energia sustentáveis e seu papel na preservação do meio ambiente.
